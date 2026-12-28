@@ -1,0 +1,36 @@
+.counter-card {
+    width: 100%;
+    max-width: 650px;
+}
+
+.counter-app {
+    width: 95%;
+    max-width: 750px;
+    background-color: #e8f0fb;
+    border: 1px solid #c9d8ea;
+}
+
+.counter-card,
+.counter-examples {
+    width: 100%;
+    max-width: none;
+}
+
+
+.total-box {
+    background-color: #e1efff;
+    color: #174b92;
+}
+
+.completed-box {
+    background-color: #e4f5e5;
+    color: #17643a;
+}
+.todo-card {
+    width: 95%;
+    max-width: 650px;
+}
+
+body {
+    background-color: #eeeafa;
+}
